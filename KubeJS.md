@@ -59,6 +59,7 @@ ServerEvents.recipes(event => {
         ['minecraft:sand'] // Input ingredient
     );
 
+    // Item Infuser
     event.recipes.woot_revived.item_infuser(
         { item: 'minecraft:netherrack', amount: 1 }, // Output item
         1000, // Consumed energy
