@@ -1,0 +1,1 @@
+Docs arrive soon! In the meantime check [wootrevived.api](https://github.com/pharuxtan/woot/tree/1.21.1/src/main/java/wootrevived/api) package.
