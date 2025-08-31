@@ -1,5 +1,7 @@
 # Recipes
 
+All recipes need to be registered on a `server_scripts` javascript file.
+
 ## 1.21.x
 
 ```js
