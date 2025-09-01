@@ -23,7 +23,7 @@ ServerEvents.recipes(event => {
 
     // Item Infuser
     event.recipes.woot_revived.item_infuser(
-        { item: 'minecraft:netherrack', amount: 1 }, // Output item
+        { item: 'minecraft:netherrack', count: 1 }, // Output item
         1000, // Consumed energy
         Fluid.of('minecraft:water', 1000), // Input fluid
         ['minecraft:sand'], // Input ingredient
@@ -32,7 +32,7 @@ ServerEvents.recipes(event => {
 
     // Stygian Anvil
     event.recipes.woot_revived.stygian_anvil(
-        { item: 'minecraft:netherrack', amount: 1 }, // Output item
+        { item: 'minecraft:netherrack', count: 1 }, // Output item
         ['minecraft:sand'], // Input base ingredient
         ['minecraft:stone'], // Input first complementary ingredient (optional argument)
         ['minecraft:stone'], // Input second complementary ingredient (optional argument)
@@ -63,7 +63,7 @@ ServerEvents.recipes(event => {
 
     // Item Infuser
     event.recipes.woot_revived.item_infuser(
-        { item: 'minecraft:netherrack', amount: 1 }, // Output item
+        { item: 'minecraft:netherrack', count: 1 }, // Output item
         1000, // Consumed energy
         { fluid: 'minecraft:water', amount: 1000 }, // Input fluid
         ['minecraft:sand'], // Input ingredient
@@ -72,7 +72,7 @@ ServerEvents.recipes(event => {
 
     // Stygian Anvil
     event.recipes.woot_revived.stygian_anvil(
-        { item: 'minecraft:netherrack', amount: 1 }, // Output item
+        { item: 'minecraft:netherrack', count: 1 }, // Output item
         ['minecraft:sand'], // Input base ingredient
         ['minecraft:stone'], // Input first complementary ingredient (optional argument)
         ['minecraft:stone'], // Input second complementary ingredient (optional argument)
