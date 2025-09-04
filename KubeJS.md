@@ -88,7 +88,7 @@ All factory mobs need to be registered on a `startup_scripts` javascript file.
 
 To access a specific you will need to use the `WootStartupEvents.registerFactoryMob(entityLocation, eventCallback)` function that take as first argument the game resource location of the mob, and as second the event callback.
 
-## Blacklist a mob from the mod
+## Blacklist a mob
 
 To blacklist a mob (make it unavailable to capture and to use on a factory), use the `blacklistMob()` function from the event. Example here with the vanilla Cow.
 
