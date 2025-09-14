@@ -8,7 +8,7 @@ repositories {
 }
 
 dependencies {
-  // woot_version example: 1.0.2-beta
+  // woot_version example: 1.0.3-beta
   // Visit https://modrinth.com/mod/woot-revived/versions to get the latest version
   compileOnly "maven.modrinth:woot-revived:${minecraft_version}-${woot_version}:api"
   localRuntime "maven.modrinth:woot-revived:${minecraft_version}-${woot_version}"
@@ -50,9 +50,9 @@ public class WootAddonPlugin implements IWootPlugin {
 
 The API package includes comments in all files to explain everything.
 
-Currently, your IDE may not download the API sources correctly, as it tries to fetch the `sources` jar instead of the `api-sources` jar. This issue will be fixed in versions released after 1.0.2-beta.
+Your IDE may not download the API sources correctly if you are using the 1.0.2-beta version or lower, as it tries to fetch the `sources` jar instead of the `api-sources` jar.
 
-In the meantime, you can manually download the sources from [Modrinth](https://modrinth.com/mod/woot-revived/versions) and add them to your IDE.
+In this case, you can manually download the sources from [Modrinth](https://modrinth.com/mod/woot-revived/versions) and add them to your IDE.
 
 ### Upgrade Items
 
