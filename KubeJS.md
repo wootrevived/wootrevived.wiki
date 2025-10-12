@@ -100,6 +100,8 @@ WootStartupEvents.registerFactoryMob("minecraft:cow", event => event.blacklistMo
 
 You can modify the drops by using the `registerDropsModifier(callback)` function with a callback where you will modify the properties. Example here adding stone to the items drops based on the looting enchantment value:
 
+You can also use the function `WootStartupEvents.registerGlobalDropsModifier(callback)` to modify the drops of every mob instead of only one.
+
 ```js
 WootStartupEvents.registerFactoryMob("minecraft:cow", event => {
   event.registerDropsModifier(properties => {
@@ -175,6 +177,10 @@ Return the current factory tier the mob has been simulated in.
 #### getRandom()
 
 Return the native RandomSource object.
+
+#### getDimension()
+
+Return the resource location of the current simulation dimension. Example: `minecraft:overworld`
 
 ## Patch the factory mob
 
