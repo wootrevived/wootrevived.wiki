@@ -51,10 +51,6 @@ public class WootAddonPlugin implements IWootPlugin {
 
 The API package includes comments in all files to explain everything.
 
-Your IDE may not download the API sources correctly if you are using the 1.0.2-beta version or lower, as it tries to fetch the `sources` jar instead of the `api-sources` jar.
-
-In this case, you can manually download the sources from [Modrinth](https://modrinth.com/mod/woot-revived/versions) and add them to your IDE.
-
 ### Upgrade Items
 
 You can find examples of upgrade item implementations in the [wootrevived.woot.upgrades](https://github.com/pharuxtan/woot/tree/1.21.1/src/main/java/wootrevived/woot/upgrades) package.
