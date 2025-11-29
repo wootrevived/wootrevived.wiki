@@ -8,10 +8,11 @@ repositories {
 }
 
 dependencies {
-  // woot_version example: 1.1.0
+  // Woot versioning format is MC_MAJOR.MC_MINOR.BREAKING.FIX
+  // woot_version example: 20.1.1.1
   // Visit https://modrinth.com/mod/woot-revived/versions to get the latest version
-  compileOnly "maven.modrinth:woot-revived:${minecraft_version}-${woot_version}:api"
-  localRuntime "maven.modrinth:woot-revived:${minecraft_version}-${woot_version}"
+  compileOnly "maven.modrinth:woot-revived:${woot_version}:api"
+  localRuntime "maven.modrinth:woot-revived:${woot_version}"
 
   // GuideME is a required dep of Woot Revived
   // Visit https://modrinth.com/mod/guideme/versions to get the latest version
